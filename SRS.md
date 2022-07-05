@@ -24,4 +24,4 @@
 
 ### Рабочий процесс
 
-<p><img src="https://github.com/tabbydoc/images/blob/master/tabbyxl/example1.svg" alt="Example 1" width="600"/></p>
+<p><img src="https://github.com/tabbydoc/images/blob/master/tabbywt/wf.svg" alt="Рабочий процесс" width="600"/></p>
